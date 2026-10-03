@@ -12,6 +12,8 @@ Controlador: Kenay-br
 
 Contato para privacidade: privacidade@kenay.com.br
 
+Encarregado pelo tratamento de dados pessoais (DPO): lab@kenay.com.br
+
 Caso este aplicativo seja operado por uma organizacao contratante, essa organizacao tambem podera atuar como controladora dos dados tratados no contexto do seu condominio, empresa ou operacao.
 
 ## Dados que coletamos
@@ -72,7 +74,7 @@ Adotamos medidas tecnicas e organizacionais razoaveis para proteger os dados con
 
 Mantemos os dados pelo tempo necessario para cumprir as finalidades descritas nesta Politica, atender obrigacoes legais, preservar historico operacional, solucionar disputas, auditar entregas e manter a seguranca do servico.
 
-Dados locais de sessao podem ser removidos do dispositivo ao sair da conta, limpar dados do app ou desinstalar o aplicativo. Dados mantidos nos servidores seguem os prazos definidos pela Kenay-br e pela organizacao contratante, conforme a finalidade operacional e obrigacoes aplicaveis.
+Dados locais de sessao podem ser removidos do dispositivo ao sair da conta, limpar dados do app ou desinstalar o aplicativo. Os registros de sessao mantidos nos servidores sao retidos por 180 dias e, apos esse periodo, excluidos de forma definitiva. Demais dados mantidos nos servidores seguem os prazos definidos pela Kenay-br e pela organizacao contratante, conforme a finalidade operacional e obrigacoes aplicaveis.
 
 ## Direitos dos titulares
 
@@ -99,5 +101,7 @@ Para duvidas, solicitacoes ou reclamacoes relacionadas a privacidade:
 Kenay-br
 
 E-mail: privacidade@kenay.com.br
+
+Encarregado (DPO): lab@kenay.com.br
 
 Site: https://kenay.com.br
