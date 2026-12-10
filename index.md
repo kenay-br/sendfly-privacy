@@ -1,8 +1,8 @@
 # Politica de Privacidade - Sendfly
 
-Ultima atualizacao: 4 de maio de 2026
+Ultima atualizacao: 10 de dezembro de 2026
 
-Esta Politica de Privacidade descreve como a Kenay-br trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Portaria Lidermax, Prowf Portaria e Orsegups Portaria.
+Esta Politica de Privacidade descreve como a Kenay-br trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Lidermax Entrega+, Prowf Portaria e Orsegups Portaria.
 
 O Sendfly e um aplicativo operacional para controle de recebimento, catalogacao e entrega de correspondencias e encomendas em condominios. O aplicativo e destinado a usuarios autorizados, como colaboradores de portaria, administradores e operadores vinculados ao condominio ou organizacao contratante.
 
