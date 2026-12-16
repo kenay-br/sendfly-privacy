@@ -2,7 +2,7 @@
 
 Ultima atualizacao: 16 de dezembro de 2026
 
-Esta Politica de Privacidade descreve como a Kenay (nome fantasia de LUIZ AUGUSTO PENA DE AVILA CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA, CNPJ 49.193.334/0001-18, titular da conta de desenvolvedor Kenay-br) trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Lidermax Entrega+ (anteriormente Portaria Lidermax), Prowf Portaria e Orsegups Portaria, cada um publicado sob licenca e autorizacao do titular da respectiva marca.
+Esta Politica de Privacidade descreve como a Kenay (nome fantasia de LUIZ AUGUSTO PENA DE AVILA CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA, CNPJ 49.193.334/0001-18, titular da conta de desenvolvedor Kenay-br) trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Lidermax Entrega+ (anteriormente Portaria Lidermax), publicado sob licenca e autorizacao da Lidermax Terceirizacao Ltda.
 
 O Sendfly e um aplicativo operacional para controle de recebimento, catalogacao e entrega de correspondencias e encomendas em condominios. O aplicativo e destinado a usuarios autorizados, como colaboradores de portaria, administradores e operadores vinculados ao condominio ou organizacao contratante.
 
