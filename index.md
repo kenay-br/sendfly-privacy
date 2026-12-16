@@ -1,14 +1,14 @@
 # Politica de Privacidade - Sendfly
 
-Ultima atualizacao: 10 de dezembro de 2026
+Ultima atualizacao: 16 de dezembro de 2026
 
-Esta Politica de Privacidade descreve como a Kenay-br trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Lidermax Entrega+, Prowf Portaria e Orsegups Portaria.
+Esta Politica de Privacidade descreve como a Kenay (nome fantasia de LUIZ AUGUSTO PENA DE AVILA CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA, CNPJ 49.193.334/0001-18, titular da conta de desenvolvedor Kenay-br) trata dados pessoais e dados do dispositivo no aplicativo Sendfly e em seus aplicativos white label, incluindo Lidermax Entrega+ (anteriormente Portaria Lidermax), Prowf Portaria e Orsegups Portaria, cada um publicado sob licenca e autorizacao do titular da respectiva marca.
 
 O Sendfly e um aplicativo operacional para controle de recebimento, catalogacao e entrega de correspondencias e encomendas em condominios. O aplicativo e destinado a usuarios autorizados, como colaboradores de portaria, administradores e operadores vinculados ao condominio ou organizacao contratante.
 
 ## Controlador e contato
 
-Controlador: Kenay-br
+Controlador: LUIZ AUGUSTO PENA DE AVILA CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA (Kenay), CNPJ 49.193.334/0001-18
 
 Contato para privacidade: privacidade@kenay.com.br
 
@@ -74,7 +74,7 @@ Adotamos medidas tecnicas e organizacionais razoaveis para proteger os dados con
 
 Mantemos os dados pelo tempo necessario para cumprir as finalidades descritas nesta Politica, atender obrigacoes legais, preservar historico operacional, solucionar disputas, auditar entregas e manter a seguranca do servico.
 
-Dados locais de sessao podem ser removidos do dispositivo ao sair da conta, limpar dados do app ou desinstalar o aplicativo. Os registros de sessao mantidos nos servidores sao retidos por 180 dias e, apos esse periodo, excluidos de forma definitiva. Demais dados mantidos nos servidores seguem os prazos definidos pela Kenay-br e pela organizacao contratante, conforme a finalidade operacional e obrigacoes aplicaveis.
+Dados locais de sessao podem ser removidos do dispositivo ao sair da conta, limpar dados do app ou desinstalar o aplicativo. Os registros de sessao mantidos nos servidores sao retidos por 180 dias e, apos esse periodo, excluidos de forma definitiva. Demais dados mantidos nos servidores seguem os prazos definidos pela Kenay e pela organizacao contratante, conforme a finalidade operacional e obrigacoes aplicaveis.
 
 ## Direitos dos titulares
 
@@ -98,7 +98,9 @@ Podemos atualizar esta Politica de Privacidade para refletir mudancas no aplicat
 
 Para duvidas, solicitacoes ou reclamacoes relacionadas a privacidade:
 
-Kenay-br
+LUIZ AUGUSTO PENA DE AVILA CONSULTORIA EM TECNOLOGIA DA INFORMACAO LTDA (Kenay)
+
+CNPJ: 49.193.334/0001-18
 
 E-mail: privacidade@kenay.com.br
 
